@@ -1,0 +1,29 @@
+{
+ "name": "Bolão LUCRO REAL",
+ "short_name": "Bolão LUCRO REAL",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#07130d",
+ "theme_color": "#07130d",
+ "icons": [
+  {
+   "src": "../icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "id": "https://4criso.github.io/VAI-DAR-BOM/lucro-real-3100-94syh5/",
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://4criso.github.io/VAI-DAR-BOM/lucro-real-3100-94syh5/manifest.webmanifest"
+  }
+ ]
+}
